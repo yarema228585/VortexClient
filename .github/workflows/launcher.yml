@@ -1,0 +1,29 @@
+name: Build Vortex Launcher
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'launcher/**'
+      - 'build.gradle'
+      - 'src/main/resources/assets/vortex_client/textures/vortex.png'
+      - '.github/workflows/launcher.yml'
+permissions:
+  contents: read
+jobs:
+  launcher:
+    runs-on: windows-2022
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Compile and verify launcher metadata
+        shell: powershell
+        run: .\launcher\BuildLauncher.ps1 -Stage
+      - uses: actions/upload-artifact@v6
+        with:
+          name: VortexLauncher-unsigned
+          path: build/launcher/VortexLauncher.exe
+          if-no-files-found: error
+          retention-days: 7

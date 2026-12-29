@@ -25,6 +25,6 @@ Launcher logs, worlds, configuration and local skin files stay in the project di
 
 This project is currently unsigned. No third-party signing approval or endorsement has been granted. Signing would cover the verified launcher build only. It would not authenticate user-installed mods, the Gradle project beside the executable, or downloaded dependencies.
 
-## Release status
+## License
 
-This is a local development version. No public release license has been selected.
+The original Vortex Client and Vortex Launcher code is available under the [MIT License](LICENSE). The Gradle Wrapper retains its own license. Minecraft and third-party dependencies remain subject to their respective licenses.

@@ -1,0 +1,11 @@
+.gradle/
+build/
+.idea/
+*.iml
+run/
+logs/
+*.exe
+*.pfx
+*.p12
+*.key
+.env

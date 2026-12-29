@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "ua.vortex.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["HandsMixin", "HighlightMixin", "SkinMixin", "TintMixin", "ZoomMixin", "OutlineMixin"],
+  "injectors": {"defaultRequire": 1}
+}

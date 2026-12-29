@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "vortex_client",
+  "version": "${version}",
+  "name": "Vortex Client",
+  "icon": "assets/vortex_client/textures/vortex.png",
+  "environment": "client",
+  "mixins": ["vortex.client.mixins.json"],
+  "entrypoints": {
+    "client": ["ua.vortex.client.VortexClient"]
+  },
+  "depends": {
+    "fabricloader": ">=${loader}",
+    "minecraft": "${minecraft}",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
